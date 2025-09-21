@@ -1,0 +1,34 @@
+[
+  {
+    "username": "Botions",
+    "email": "alma@gmail.com",
+    "passwordHash": "$2a$08$FTwUKj2F.s9HqfkqxKuCke.6mh47A5qdZLJgJvfxcW6ayu6nMAFXu",
+    "servers": [
+      {
+        "name": "Körte",
+        "type": "minecraft"
+      },
+      {
+        "name": "BanánRoleplay",
+        "type": "fivem"
+      }
+    ]
+  },
+  {
+    "username": "Alma1",
+    "email": "alma1@gmail.com",
+    "passwordHash": "$2a$08$dmdMzycwOLP7puXsZSv5mekBuPsC4pf1cpf9tdxPHyPuliHhvsLQi",
+    "servers": [
+      {
+        "name": "Alma",
+        "type": "fivem"
+      }
+    ]
+  },
+  {
+    "username": "Alma11",
+    "email": "alma1@gmai.com",
+    "passwordHash": "$2a$08$MOPldPu7O6JWbFt1jrPvtODPDfATQXQUAInpfesbkbNyLiBOnEIuq",
+    "servers": []
+  }
+]
